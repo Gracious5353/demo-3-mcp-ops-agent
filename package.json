@@ -1,0 +1,25 @@
+{
+  "name": "demo-3-mcp-ops-agent",
+  "version": "1.0.0",
+  "description": "Custom TypeScript MCP Server and AI Operations Agent with strict Zod schemas, dry-run/confirm-before-write safety guards, and JSONL flight-recorder audit logs.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "mcp:stdio": "tsx src/mcp-server.ts",
+    "demo": "tsx src/cli-demo.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
