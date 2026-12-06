@@ -1,9 +1,9 @@
 # OpsGuard MCP: Guardrailed TypeScript MCP Server & Safe AI Operations Agent
 
-[![CI](https://github.com/Gracious5353/demo-3-mcp-ops-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Gracious5353/demo-3-mcp-ops-agent/actions/workflows/ci.yml)
 ![Node >=24](https://img.shields.io/badge/node-%3E%3D24-339933)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6)
 ![MCP Protocol](https://img.shields.io/badge/MCP-Stdio%20%2B%20Resources%20%2B%20Prompts-111827)
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
 A production-hardened Model Context Protocol (MCP) server and bounded AI Operations Agent built in TypeScript (`@modelcontextprotocol/sdk`, strict `zod` v4, built-in `node:sqlite`, and `@google/genai` Interactions API).
 

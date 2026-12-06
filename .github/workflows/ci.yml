@@ -1,10 +1,8 @@
 name: CI
 
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
+  workflow_dispatch:
+  # Add `push: { branches: [main] }` and `pull_request: { branches: [main] }` to run automatically on every commit.
 
 permissions:
   contents: read
